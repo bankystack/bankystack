@@ -1,16 +1,14 @@
-## Hi there 👋
+👋 Hi, I’m @bankystack  
 
-<!--
-**bankystack/bankystack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of **data, AI, and systems** — from data integration and analytics to machine learning–driven workflows.
 
-Here are some ideas to get you started:
+🔍 Current focus  
+• Improving AI model performance through task-specific evaluation and refinement  
+• Building and modernizing data pipelines and analytics stacks  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 Open to collaborating on  
+• Data integration & ETL  
+• Analytics and visualization  
+• Applied AI / ML projects  
+
+📫 Connect with me: https://www.linkedin.com/in/obanky
